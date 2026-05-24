@@ -1,0 +1,1 @@
+savedcmd_/home/robbin/driver_dev/hello_driver/hello.mod := printf '%s\n'   hello.o | awk '!x[$$0]++ { print("/home/robbin/driver_dev/hello_driver/"$$0) }' > /home/robbin/driver_dev/hello_driver/hello.mod

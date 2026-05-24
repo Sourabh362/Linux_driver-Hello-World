@@ -1,0 +1,1 @@
+savedcmd_/home/robbin/driver_dev/hello_driver/hello.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/robbin/driver_dev/hello_driver/hello.ko /home/robbin/driver_dev/hello_driver/hello.o /home/robbin/driver_dev/hello_driver/hello.mod.o
